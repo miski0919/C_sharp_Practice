@@ -1,0 +1,80 @@
+# Key Features & Projects Covered
+
+This repository contains four projects demonstrating fundamental programming concepts using C# and Windows Forms.
+
+## 1. Ending Balance Calculator
+
+**Concept:** Loop Control Structures (`while` loop)
+
+**Description:**  
+Calculates the ending account balance over a specified number of months using monthly interest accumulation.
+
+**Features:**
+- Accepts the initial balance and total number of months.
+- Uses a pretest `while` loop to calculate monthly interest.
+- Displays the running balance for each month in a `ListBox`.
+- Shows the final calculated balance in a label.
+
+## 2. Random Number Generator
+
+**Concept:** The `Random` Class
+
+**Description:**  
+Generates a random integer within a specified range using the C# `Random` class.
+
+**Features:**
+- Creates a `.NET Random` object.
+- Uses the `Next()` method to generate random numbers.
+- Displays the generated number in a `MessageBox`.
+
+## 3. Read Text File Output
+
+**Concept:** File Handling and Stream Reading (`StreamReader`)
+
+**Description:**  
+Reads a text file line by line and displays its contents in a `ListBox`.
+
+**Features:**
+- Opens a text file using `File.OpenText()`.
+- Uses a `while` loop with `EndOfStream` to read until the end of the file.
+- Reads individual lines using `ReadLine()`.
+- Uses `try-catch` to handle file-reading errors and ensures the file is closed safely.
+
+## 4. Save File Application
+
+**Concept:** File Handling and Stream Writing (`StreamWriter`)
+
+**Description:**  
+Allows users to select a destination and save text data to a file using the Windows Save File Dialog.
+
+**Features:**
+- Opens the Save As dialog using `SaveFileDialog`.
+- Handles the user's OK and Cancel actions.
+- Creates a text file using `File.CreateText()`.
+- Writes data using `StreamWriter.WriteLine()`.
+- Closes the file stream after writing.
+
+## Technologies Used
+
+- C#
+- .NET Framework / .NET
+- Windows Forms
+- Visual Studio
+- File Handling
+- Loop Control Structures
+
+## Learning Objectives
+
+These projects demonstrate practical applications of:
+
+- `while` loops
+- Random number generation
+- Reading text files
+- Writing and saving files
+- Exception handling
+- Windows Forms controls and dialog boxes
+
+
+## Conclusion
+
+These projects provide hands-on experience with C# programming fundamentals, Windows Forms applications, and file input/output operations.
