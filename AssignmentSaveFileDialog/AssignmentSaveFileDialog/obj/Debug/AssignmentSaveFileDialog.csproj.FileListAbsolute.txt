@@ -1,0 +1,10 @@
+D:\C#\First_Example_of_CA242\C_sharp_Practice\AssignmentSaveFileDialog\AssignmentSaveFileDialog\bin\Debug\AssignmentSaveFileDialog.exe.config
+D:\C#\First_Example_of_CA242\C_sharp_Practice\AssignmentSaveFileDialog\AssignmentSaveFileDialog\bin\Debug\AssignmentSaveFileDialog.exe
+D:\C#\First_Example_of_CA242\C_sharp_Practice\AssignmentSaveFileDialog\AssignmentSaveFileDialog\bin\Debug\AssignmentSaveFileDialog.pdb
+D:\C#\First_Example_of_CA242\C_sharp_Practice\AssignmentSaveFileDialog\AssignmentSaveFileDialog\obj\Debug\AssignmentSaveFileDialog.csproj.AssemblyReference.cache
+D:\C#\First_Example_of_CA242\C_sharp_Practice\AssignmentSaveFileDialog\AssignmentSaveFileDialog\obj\Debug\AssignmentSaveFileDialog.Form1.resources
+D:\C#\First_Example_of_CA242\C_sharp_Practice\AssignmentSaveFileDialog\AssignmentSaveFileDialog\obj\Debug\AssignmentSaveFileDialog.Properties.Resources.resources
+D:\C#\First_Example_of_CA242\C_sharp_Practice\AssignmentSaveFileDialog\AssignmentSaveFileDialog\obj\Debug\AssignmentSaveFileDialog.csproj.GenerateResource.cache
+D:\C#\First_Example_of_CA242\C_sharp_Practice\AssignmentSaveFileDialog\AssignmentSaveFileDialog\obj\Debug\AssignmentSaveFileDialog.csproj.CoreCompileInputs.cache
+D:\C#\First_Example_of_CA242\C_sharp_Practice\AssignmentSaveFileDialog\AssignmentSaveFileDialog\obj\Debug\AssignmentSaveFileDialog.exe
+D:\C#\First_Example_of_CA242\C_sharp_Practice\AssignmentSaveFileDialog\AssignmentSaveFileDialog\obj\Debug\AssignmentSaveFileDialog.pdb
