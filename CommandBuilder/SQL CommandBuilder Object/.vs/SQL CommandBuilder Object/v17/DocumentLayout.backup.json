@@ -1,0 +1,53 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\C#\\First_Example_CA242\\SQL CommandBuilder Object\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{B087CDDF-A7E9-4AFD-A608-C0FDF6509155}|SQL CommandBuilder Object\\SQL CommandBuilder Object.csproj|d:\\c#\\first_example_ca242\\sql commandbuilder object\\sql commandbuilder object\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{B087CDDF-A7E9-4AFD-A608-C0FDF6509155}|SQL CommandBuilder Object\\SQL CommandBuilder Object.csproj|solutionrelative:sql commandbuilder object\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B087CDDF-A7E9-4AFD-A608-C0FDF6509155}|SQL CommandBuilder Object\\SQL CommandBuilder Object.csproj|d:\\c#\\first_example_ca242\\sql commandbuilder object\\sql commandbuilder object\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B087CDDF-A7E9-4AFD-A608-C0FDF6509155}|SQL CommandBuilder Object\\SQL CommandBuilder Object.csproj|solutionrelative:sql commandbuilder object\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Form1.cs",
+              "DocumentMoniker": "D:\\C#\\First_Example_CA242\\SQL CommandBuilder Object\\SQL CommandBuilder Object\\Form1.cs",
+              "RelativeDocumentMoniker": "SQL CommandBuilder Object\\Form1.cs",
+              "ToolTip": "D:\\C#\\First_Example_CA242\\SQL CommandBuilder Object\\SQL CommandBuilder Object\\Form1.cs*",
+              "RelativeToolTip": "SQL CommandBuilder Object\\Form1.cs*",
+              "ViewState": "AgIAAHwAAAAAAAAAAAAqwP0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-22T17:33:24.69Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Form1.cs [Design]",
+              "DocumentMoniker": "D:\\C#\\First_Example_CA242\\SQL CommandBuilder Object\\SQL CommandBuilder Object\\Form1.cs",
+              "RelativeDocumentMoniker": "SQL CommandBuilder Object\\Form1.cs",
+              "ToolTip": "D:\\C#\\First_Example_CA242\\SQL CommandBuilder Object\\SQL CommandBuilder Object\\Form1.cs [Design]*",
+              "RelativeToolTip": "SQL CommandBuilder Object\\Form1.cs [Design]*",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-22T17:30:24.277Z",
+              "EditorCaption": " [Design]"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

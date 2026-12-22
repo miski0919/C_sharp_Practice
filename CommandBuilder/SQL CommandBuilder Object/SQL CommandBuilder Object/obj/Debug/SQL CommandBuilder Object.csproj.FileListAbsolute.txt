@@ -1,0 +1,11 @@
+D:\C#\First_Example_CA242\SQL CommandBuilder Object\SQL CommandBuilder Object\obj\Debug\SQL CommandBuilder Object.csproj.AssemblyReference.cache
+D:\C#\First_Example_CA242\SQL CommandBuilder Object\SQL CommandBuilder Object\obj\Debug\SQL_CommandBuilder_Object.Form1.resources
+D:\C#\First_Example_CA242\SQL CommandBuilder Object\SQL CommandBuilder Object\obj\Debug\SQL_CommandBuilder_Object.Properties.Resources.resources
+D:\C#\First_Example_CA242\SQL CommandBuilder Object\SQL CommandBuilder Object\obj\Debug\SQL CommandBuilder Object.csproj.GenerateResource.cache
+D:\C#\First_Example_CA242\SQL CommandBuilder Object\SQL CommandBuilder Object\obj\Debug\SQL CommandBuilder Object.csproj.CoreCompileInputs.cache
+D:\C#\First_Example_CA242\SQL CommandBuilder Object\SQL CommandBuilder Object\bin\Debug\SQL CommandBuilder Object.exe.config
+D:\C#\First_Example_CA242\SQL CommandBuilder Object\SQL CommandBuilder Object\bin\Debug\SQL CommandBuilder Object.exe
+D:\C#\First_Example_CA242\SQL CommandBuilder Object\SQL CommandBuilder Object\bin\Debug\SQL CommandBuilder Object.pdb
+D:\C#\First_Example_CA242\SQL CommandBuilder Object\SQL CommandBuilder Object\obj\Debug\SQL CommandBuilder Object.exe
+D:\C#\First_Example_CA242\SQL CommandBuilder Object\SQL CommandBuilder Object\obj\Debug\SQL CommandBuilder Object.pdb
+D:\C#\First_Example_CA242\SQL CommandBuilder Object\SQL CommandBuilder Object\obj\Debug\SQL CommandBuilder Object.exe.config
