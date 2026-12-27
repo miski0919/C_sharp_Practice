@@ -1,0 +1,11 @@
+D:\C#\First_Example_CA242\BankAccountManagementSystem\BankAccountManagementSystem\obj\Debug\BankAccountManagementSystem.csproj.AssemblyReference.cache
+D:\C#\First_Example_CA242\BankAccountManagementSystem\BankAccountManagementSystem\obj\Debug\BankAccountManagementSystem.Form1.resources
+D:\C#\First_Example_CA242\BankAccountManagementSystem\BankAccountManagementSystem\obj\Debug\BankAccountManagementSystem.Properties.Resources.resources
+D:\C#\First_Example_CA242\BankAccountManagementSystem\BankAccountManagementSystem\obj\Debug\BankAccountManagementSystem.csproj.GenerateResource.cache
+D:\C#\First_Example_CA242\BankAccountManagementSystem\BankAccountManagementSystem\obj\Debug\BankAccountManagementSystem.csproj.CoreCompileInputs.cache
+D:\C#\First_Example_CA242\BankAccountManagementSystem\BankAccountManagementSystem\bin\Debug\BankAccountManagementSystem.exe.config
+D:\C#\First_Example_CA242\BankAccountManagementSystem\BankAccountManagementSystem\bin\Debug\BankAccountManagementSystem.exe
+D:\C#\First_Example_CA242\BankAccountManagementSystem\BankAccountManagementSystem\bin\Debug\BankAccountManagementSystem.pdb
+D:\C#\First_Example_CA242\BankAccountManagementSystem\BankAccountManagementSystem\obj\Debug\BankAccountManagementSystem.exe
+D:\C#\First_Example_CA242\BankAccountManagementSystem\BankAccountManagementSystem\obj\Debug\BankAccountManagementSystem.pdb
+D:\C#\First_Example_CA242\BankAccountManagementSystem\BankAccountManagementSystem\obj\Debug\BankAccountManagementSystem.exe.config
